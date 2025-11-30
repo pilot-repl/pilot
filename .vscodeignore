@@ -1,0 +1,30 @@
+# Development files
+.git/
+.github/
+.vscode/
+.nvmrc
+.gitignore
+
+# Source files (compiled to dist/)
+src/
+test/
+*.ts
+!types/**/*.ts
+tsconfig*.json
+tsup.config*.ts
+vitest.config.ts
+biome
+biome.json
+
+# Build artifacts
+coverage/
+node_modules/
+*.log
+
+# Keep these:
+# dist/
+# types/
+# images/
+# README.md
+# LICENSE
+# package.json
